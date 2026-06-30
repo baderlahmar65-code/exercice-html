@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio</title>
+</head>
+<body>
+
+    <!-- En-tête -->
+    <header>
+        <h1>Mon Portfolio</h1>
+
+        <!-- Barre de navigation -->
+        <nav>
+            <a href="#home">Home</a> |
+            <a href="#about">About</a> |
+            <a href="#work">Work</a> |
+            <a href="#resume">Resume</a> |
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Section Home -->
+        <section id="home">
+            <h2>Bienvenue</h2>
+            <p>Bienvenue sur mon portfolio personnel.</p>
+        </section>
+
+        <!-- Section About -->
+        <section id="about">
+            <h2>About</h2>
+
+            <p>
+                Je suis étudiant en développement web. J'aime créer des sites web
+                modernes avec HTML, CSS et JavaScript.
+            </p>
+
+            <h3>Mes compétences</h3>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Python</li>
+            </ul>
+
+            <h3>Présentation vidéo</h3>
+            <video width="400" controls>
+                <source src="video.mp4" type="video/mp4">
+                Votre navigateur ne supporte pas la vidéo.
+            </video>
+
+            <h3>Présentation audio</h3>
+            <audio controls>
+                <source src="audio.mp3" type="audio/mpeg">
+                Votre navigateur ne supporte pas l'audio.
+            </audio>
+        </section>
+
+        <!-- Section Work -->
+        <section id="work">
+            <h2>Work</h2>
+
+            <p>Voici quelques-uns de mes projets :</p>
+
+            <ol>
+                <li>Site E-commerce</li>
+                <li>Application de gestion</li>
+                <li>Portfolio personnel</li>
+            </ol>
+
+            <table border="1">
+                <tr>
+                    <th>Projet</th>
+                    <th>Technologie</th>
+                    <th>Année</th>
+                </tr>
+
+                <tr>
+                    <td>Portfolio</td>
+                    <td>HTML / CSS</td>
+                    <td>2025</td>
+                </tr>
+
+                <tr>
+                    <td>Gestion Étudiants</td>
+                    <td>JavaScript</td>
+                    <td>2026</td>
+                </tr>
+
+                <tr>
+                    <td>Site E-commerce</td>
+                    <td>HTML, CSS, PHP</td>
+                    <td>2026</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Section Resume -->
+        <section id="resume">
+            <h2>Resume</h2>
+
+            <h3>Formation</h3>
+
+            <ul>
+                <li>Licence en Informatique</li>
+                <li>Formation Développement Web</li>
+            </ul>
+
+            <h3>Expérience</h3>
+
+            <p>Développeur Web Junior - Stage de 3 mois.</p>
+        </section>
+
+        <!-- Section Contact -->
+        <section id="contact">
+            <h2>Contact</h2>
+
+            <form action="#" method="post">
+
+                <label for="nom">Nom :</label><br>
+                <input type="text" id="nom" name="nom" required><br><br>
+
+                <label for="email">Email :</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="sujet">Sujet :</label><br>
+                <input type="text" id="sujet" name="sujet"><br><br>
+
+                <label for="message">Message :</label><br>
+                <textarea id="message" name="message" rows="5" cols="40"></textarea><br><br>
+
+                <input type="submit" value="Envoyer">
+                <input type="reset" value="Effacer">
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+        <p>&copy; 2026 Mon Portfolio | Tous droits réservés.</p>
+    </footer>
+
+</body>
+</html>
+Structure du projet
